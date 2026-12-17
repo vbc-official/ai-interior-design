@@ -1,6 +1,6 @@
 {
   "name": "ai-interior-design",
-  "displayName": "AI Interior Design - Gợi ý bố trí nội thất từ ảnh chụp căn phòng",
+  "displayName": "AI Interior Design - Suggest interior layouts from room photos | Gợi ý bố trí nội thất từ ảnh chụp căn phòng",
   "version": "1.0.0",
   "author": {
     "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
@@ -8,7 +8,7 @@
   },
   "repository": "https://github.com/vbc-official/ai-interior-design",
   "homepage": "https://github.com/vbc-official/ai-interior-design",
-  "description": "Gợi ý bố trí nội thất từ ảnh chụp căn phòng. Dành cho Chủ nhà.",
+  "description": "Suggest interior layouts from room photos. Gợi ý bố trí nội thất từ ảnh chụp căn phòng. Target: Homeowners / Chủ nhà.",
   "logo": "assets/icon.svg",
   "suggestedPrompts": [
     "Chủ nhà gửi ảnh phòng trống, phòng thô hoặc phòng cũ muốn xem phương án \"lột xác\" theo phong cách mới",

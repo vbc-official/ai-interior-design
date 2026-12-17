@@ -16,6 +16,8 @@ metadata:
 
 # AI Interior Design
 
+> **Language Rule / Quy tắc ngôn ngữ:** Respond in the user's language (English or Vietnamese) or bilingually when requested.
+
 Kỹ năng phân tích ảnh chụp hiện trạng căn phòng để đề xuất phương án cải tạo, phối màu, chọn vật liệu và bố trí nội thất hợp lý theo diện tích nhà ở Việt Nam (chung cư, nhà phố), kèm bản vẽ mô tả/prompt render và dự toán theo 3 mức ngân sách.
 
 ## Khi nào kích hoạt (When to Use)
