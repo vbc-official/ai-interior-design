@@ -1,7 +1,7 @@
 ---
 name: ai-interior-design
 description: >-
-  Use when applying AI Interior Design: Gợi ý thiết kế và bố trí nội thất từ ảnh chụp căn phòng thực tế, tối ưu luồng giao thông, phong cách phổ biến tại Việt Nam và phân tầng ngân sách.
+  Use when you need to suggest interior layouts from room photos | Kích hoạt khi cần gợi ý bố trí nội thất từ ảnh chụp căn phòng.
 ---
 
 # AI Interior Design

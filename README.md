@@ -55,6 +55,14 @@ Copy `skills/ai-interior-design/` into `~/.gemini/config/skills/`, `~/.claude/sk
 - *"Người dùng cần tư vấn phối màu tường-sàn-nội thất, sắp xếp lại đồ đạc cho thoáng hơn hoặc tối ưu căn hộ nhỏ (studio, 1-2PN)"*
 - *"Người dùng cần ý tưởng render nội thất AI (ControlNet/Image-to-Image/Midjourney) mà vẫn giữ nguyên kết cấu cửa sổ, dầm trần, cột nhà hiện có"*
 
+## English Overview & Agent Prompts
+
+- **Summary:** Suggest interior layouts from room photos
+- **Target Audience:** Homeowners
+- **Operating Manual:** See [skills/ai-interior-design/SKILL.md](./skills/ai-interior-design/SKILL.md) for full English/Vietnamese instructions, smart defaults, and validation checklists.
+- **Sample English Prompts:**
+- *"Use ai-interior-design to suggest interior layouts from room photos."*
+
 ---
 
 ## License / Giấy phép

@@ -8,7 +8,7 @@
   },
   "repository": "https://github.com/vbc-official/ai-interior-design",
   "homepage": "https://github.com/vbc-official",
-  "description": "Suggest interior layouts from room photos. Gợi ý bố trí nội thất từ ảnh chụp căn phòng. Target: Homeowners / Chủ nhà.",
+  "description": "Suggest interior layouts from room photos | Gợi ý bố trí nội thất từ ảnh chụp căn phòng",
   "logo": "assets/icon.svg",
   "suggestedPrompts": [
     "Chủ nhà gửi ảnh phòng trống, phòng thô hoặc phòng cũ muốn xem phương án \"lột xác\" theo phong cách mới",
