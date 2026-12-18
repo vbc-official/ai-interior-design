@@ -1,17 +1,7 @@
 ---
 name: ai-interior-design
-description: "Gợi ý thiết kế và bố trí nội thất từ ảnh chụp căn phòng thực tế, tối ưu luồng giao thông, phong cách phổ biến tại Việt Nam và phân tầng ngân sách."
-metadata:
-  code: "AI-37"
-  title: "AI Interior Design"
-  group: "Dễ lan truyền"
-  priority: null
-  score: null
-  target_users: "Chủ nhà"
-  menu_categories:
-    - "Design"
-    - "Lifestyle"
-  version: "1.0.0"
+description: >-
+  Use when applying AI Interior Design: Gợi ý thiết kế và bố trí nội thất từ ảnh chụp căn phòng thực tế, tối ưu luồng giao thông, phong cách phổ biến tại Việt Nam và phân tầng ngân sách.
 ---
 
 # AI Interior Design
